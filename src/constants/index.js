@@ -29,10 +29,10 @@ const words = [
 ];
 
 const counterItems = [
-  { value: 15, suffix: "+", label: "Years of Experience" },
-  { value: 200, suffix: "+", label: "Satisfied Clients" },
-  { value: 108, suffix: "+", label: "Completed Projects" },
-  { value: 90, suffix: "%", label: "Client Retention Rate" },
+  { value: 5, suffix: "+", label: "Years Building Software" },
+  { value: 19, suffix: "", label: "Public GitHub Repositories" },
+  { value: 731, suffix: "", label: "SkoolConnect Accounts" },
+  { value: 29, suffix: "/30", label: "OPay Scholar 2026 Final Exam" },
 ];
 
 const logoIconsList = [
@@ -147,39 +147,78 @@ const techStackIcons = [
 
 const expCards = [
   {
-    review: "Emmanuel .A. brought creativity and technical expertise to the team, significantly improving our frontend performance. His work has been invaluable in delivering faster experiences.",
-    imgPath: "/images/exp1.png",
-    logoPath: "/images/logo1.png",
-    title: "Frontend Developer",
-    date: "January 2023 - Present",
+    summary:
+      "Leading technology and product for SkoolConnectNG, a live student networking platform for Nigerian students and aspirants.",
+    company: "SkoolConnect Nigeria",
+    initials: "SC",
+    title: "Chief Technology Officer",
+    date: "February 2026 - Present",
     responsibilities: [
-      "Developed and maintained user-facing features using the Hostinger website.",
-      "Collaborated closely with UI/UX designers to ensure seamless user experiences.",
-      "Optimized web applications for maximum speed and scalability.",
+      "Launched SkoolConnectNG as a live platform, now with 731 registered accounts.",
+      "Own the technical roadmap and platform architecture, and approve all code deployments and infrastructure changes.",
+      "Manage and mentor the technology team, and set security and data-protection standards for student data.",
     ],
   },
   {
-    review: "Tech Emma contributions to AWS web applications have been outstanding. He approaches challenges with a problem-solving mindset.",
-    imgPath: "/images/exp2.png",
-    logoPath: "/images/logo2.png",
-    title: "Full Stack Developer",
-    date: "June 2020 - December 2023",
+    summary:
+      "Building web and mobile products for fintech, e-commerce, enterprise and crypto clients.",
+    company: "Freelance & Contract",
+    initials: "SE",
+    title: "Software Engineer",
+    date: "2021 - Present",
     responsibilities: [
-      "Led the development of Managment System {AWS} applications, focusing on security and tracking of devices.",
-      "Worked as the backend engineers and also integrate APIs seamlessly with the frontend.",
-      "Contributed to open-source projects that were used with the Docker ecosystem.",
+      "Built and shipped responsive web and mobile apps with React, Next.js, React Native, Django and Laravel.",
+      "Designed secure RESTful APIs and backend services with Node.js, Express, MongoDB and SQL.",
+      "Implemented authentication and role-based access control to protect user and transaction data.",
     ],
   },
   {
-    review: "Tech Emma work on Appwrite’s mobile app brought a high level of quality and efficiency. He delivered solutions that enhanced our mobile experience & meet our product goals.",
-    imgPath: "/images/exp3.png",
-    logoPath: "/images/logo3.png",
-    title: "React Native Developer",
-    date: "March 2019 - May 2020",
+    summary:
+      "IT support and internal software development, including a Visitor Management System built with a four-person team.",
+    company: "NNPC Limited",
+    initials: "NN",
+    title: "IT Support Technician",
+    date: "January 2025 - June 2026",
     responsibilities: [
-      "Built cross-platform mobile apps using React Native, integrating with Appwrite's backend services.",
-      "Improved app performance and user experience through code optimization and testing.",
-      "Coordinated with the product team to implement features based on feedback.",
+      "Helped design a Visitor Management System that digitally tracks visitor entry, stay and exit.",
+      "Built the system around security and compliance requirements.",
+      "Provided on-site IT support to staff across hardware, software and network issues.",
+    ],
+  },
+  {
+    summary:
+      "Full-stack development apprenticeship across front-end and back-end stacks.",
+    company: "Cophild Consult",
+    initials: "CC",
+    title: "Full-stack Developer",
+    date: "March 2024 - October 2024",
+    responsibilities: [
+      "Built responsive front-end interfaces with HTML, CSS, JavaScript and React.js.",
+      "Developed back-end features with Python (Django) and PHP (Laravel).",
+    ],
+  },
+  {
+    summary:
+      "IT internship rotating across service desk, networking and database teams in a banking environment.",
+    company: "FirstBank",
+    initials: "FB",
+    title: "Information Technology Intern",
+    date: "March 2024 - June 2024",
+    responsibilities: [
+      "Supported the IT service desk, resolving staff technical issues.",
+      "Assisted the networking team using Cisco software and the database team with MySQL and Oracle.",
+    ],
+  },
+  {
+    summary:
+      "Contributed to an enterprise Access Management System for corporate user permissions and authentication.",
+    company: "NETCO (NNPC subsidiary)",
+    initials: "NE",
+    title: "Software Engineer Intern",
+    date: "2020",
+    responsibilities: [
+      "Resolved software defects and optimised backend database queries using user feedback and error logs.",
+      "Tested and deployed web applications against requirements and organisational standards.",
     ],
   },
 ];
@@ -201,46 +240,16 @@ const expLogos = [
 
 const testimonials = [
   {
-    name: "Charle's Visuals",
-    mentions: "@estherhoward",
-    review:
-      "I can’t say enough good things about EmmaTech. He was able to take our complex church media project requirements and turn them into a seamless, functional website. His problem-solving abilities are outstanding.",
-    imgPath: "/images/client1.png",
-  },
-  {
-    name: "Olu charles",
-    mentions: "@wadewarren",
-    review:
-      "Working with Emma was a fantastic experience. He transformed our outdated website into a modern, user-friendly platform. His attention to detail and commitment to quality are unmatched. Highly recommend him for any web dev projects.",
-    imgPath: "/images/client3.png",
-  },
-  {
     name: "Niles Gideon",
-    mentions: "@guyhawkins",
+    initials: "NG",
     review:
-      "Collaborating with EmmaTech was an absolute pleasure. His professionalism, promptness, and dedication to delivering exceptional results were evident throughout our project. Adrian's enthusiasm for every facet of development truly stands out. If you're seeking to elevate your website and elevate your brand, Adrian is the ideal partner.",
-    imgPath: "/images/client2.png",
-  },
-  {
-    name: "Marvin McKinney",
-    mentions: "@marvinmckinney",
-    review:
-      "Akinmolayan. E, was a pleasure to work with. He turned our outdated website into a fresh, intuitive platform that’s both modern and easy to navigate. Fantastic work overall.",
-    imgPath: "/images/client5.png",
+      "Collaborating with Emmanuel was an absolute pleasure. His professionalism, promptness, and dedication to delivering exceptional results were evident throughout our project. His enthusiasm for every facet of development truly stands out. If you're seeking to elevate your website and your brand, Emmanuel is the ideal partner.",
   },
   {
     name: "Olajide Gloria",
-    mentions: "@floydmiles",
+    initials: "OG",
     review:
-      "Emma expertise in web development is truly impressive. He delivered a robust and scalable solution for our e-commerce site, and our online sales have significantly increased since the launch. He’s a true professional!",
-    imgPath: "/images/client4.png",
-  },
-  {
-    name: "Albert Flores",
-    mentions: "@albertflores",
-    review:
-      "Emmanuel,Akinmolayan was a pleasure to work with. He understood our requirements perfectly and delivered a website that exceeded our expectations. His skills in both frontend and backend dev are top-notch.",
-    imgPath: "/images/client6.png",
+      "Emmanuel's expertise in web development is truly impressive. He delivered a robust and scalable solution for our e-commerce site, and our online sales have significantly increased since the launch. He's a true professional!",
   },
 ];
 

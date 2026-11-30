@@ -79,13 +79,13 @@ const Hero = () => {
                   <div className="w-1/3">
                     <img 
                       src="/images/profile.jpg" 
-                      alt="Samson O" 
+                      alt="Emmanuel Akinmolayan" 
                       className="w-full h-full object-cover" 
                     />
                   </div>
                   
                   <div className="w-2/3 p-3 bg-black/40 backdrop-blur-sm flex flex-col justify-center">
-                    <h3 className="text-white font-bold text-lg">Emmauel A.</h3>
+                    <h3 className="text-white font-bold text-lg">Emmanuel A.</h3>
                     <p className="text-white-50 text-sm">Fullstack Engineer</p>
                     <button 
                       onClick={downloadResume}
@@ -144,7 +144,7 @@ const Hero = () => {
             <div className="relative rounded-2xl overflow-hidden border-2 border-white/20 shadow-xl shadow-black/50 w-72 h-96">
               <img 
                 src="/images/profile.jpg" 
-                alt="Samson O" 
+                alt="Emmanuel Akinmolayan" 
                 className="w-full h-full object-cover" 
               />
               
