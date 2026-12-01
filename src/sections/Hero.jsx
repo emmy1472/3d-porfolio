@@ -30,7 +30,7 @@ const Hero = () => {
     // Create an anchor element to trigger download
     const link = document.createElement('a');
     link.href = '/Resumes.pdf';
-    link.download = 'EmmaTech_Resume.pdf';
+    link.download = 'Akinmolayan_Emmanuel_CV.pdf';
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
