@@ -62,6 +62,7 @@ const ConsultingCard = ({ project, cardRef }) => (
 const AppShowcase = () => {
   const sectionRef = useRef(null);
   const featuredRef = useRef(null);
+  const fashionLabRef = useRef(null);
   const cardRefs = useRef([]);
 
   useGSAP(() => {
@@ -71,7 +72,7 @@ const AppShowcase = () => {
       { opacity: 1, duration: 1.5 }
     );
 
-    const cards = [featuredRef.current, ...cardRefs.current];
+    const cards = [featuredRef.current, fashionLabRef.current, ...cardRefs.current];
 
     cards.forEach((card, index) => {
       gsap.fromTo(
@@ -129,6 +130,45 @@ const AppShowcase = () => {
                 cardRef={(el) => (cardRefs.current[i] = el)}
               />
             ))}
+          </div>
+        </div>
+
+        <div className="showcaselayout mt-20">
+          <div ref={fashionLabRef} className="first-project-wrapper">
+            <div className="image-wrapper">
+              <img
+                src="/images/fashionlab.png"
+                alt="Fashion Lab 3D garment studio with 2D pattern drafting"
+              />
+            </div>
+            <div className="text-content">
+              <h2>Fashion Lab: Fashion Design &amp; Production Platform</h2>
+              <p className="text-white-50 md:text-xl">
+                An end-to-end platform that takes a garment from idea to
+                production: a live 3D garment simulation synced with 2D pattern
+                drafting, a nine-stage workflow from measurements to showroom,
+                and DXF export. Built with Next.js, React, TypeScript, Three.js
+                and Supabase.
+              </p>
+              <div className="flex flex-wrap gap-3 mt-4">
+                <a
+                  href="https://fashion-lab-eta.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-block px-6 py-2 bg-blue-500 text-white rounded-md hover:bg-blue-600 transition-colors"
+                >
+                  Live demo
+                </a>
+                <a
+                  href="https://github.com/emmy1472/fashion-lab"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-block px-6 py-2 border border-white/30 text-white rounded-md hover:border-white/60 transition-colors"
+                >
+                  Source code
+                </a>
+              </div>
+            </div>
           </div>
 
           <div className="project-list-wrapper overflow-hidden">
