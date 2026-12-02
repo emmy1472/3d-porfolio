@@ -187,6 +187,18 @@ const expCards = [
   },
   {
     summary:
+      "Contributed to an enterprise Access Management System for corporate user permissions and authentication.",
+    company: "NETCO (NNPC subsidiary)",
+    initials: "NE",
+    title: "Software Engineer Intern",
+    date: "January 2025 - December 2025",
+    responsibilities: [
+      "Resolved software defects and optimised backend database queries using user feedback and error logs.",
+      "Tested and deployed web applications against requirements and organisational standards.",
+    ],
+  },
+  {
+    summary:
       "Full-stack development apprenticeship across front-end and back-end stacks.",
     company: "Cophild Consult",
     initials: "CC",
@@ -207,18 +219,6 @@ const expCards = [
     responsibilities: [
       "Supported the IT service desk, resolving staff technical issues.",
       "Assisted the networking team using Cisco software and the database team with MySQL and Oracle.",
-    ],
-  },
-  {
-    summary:
-      "Contributed to an enterprise Access Management System for corporate user permissions and authentication.",
-    company: "NETCO (NNPC subsidiary)",
-    initials: "NE",
-    title: "Software Engineer Intern",
-    date: "2020",
-    responsibilities: [
-      "Resolved software defects and optimised backend database queries using user feedback and error logs.",
-      "Tested and deployed web applications against requirements and organisational standards.",
     ],
   },
 ];
