@@ -59,10 +59,38 @@ const ConsultingCard = ({ project, cardRef }) => (
   </div>
 );
 
+const koboVaultShots = [
+  {
+    title: "Crypto at a locked price",
+    text: "Live naira prices for BTC, ETH, USDT and SOL. A quote holds the price for 30 seconds and the trade needs your PIN.",
+    imgPath: "/images/kobovault-crypto.png",
+    alt: "Kobo Vault crypto markets with a buy panel",
+    bg: "bg-[#EAF4EF]",
+  },
+  {
+    title: "Installs on your phone",
+    text: "A web app you add to your home screen, with offline-ready loading and a phone-first layout.",
+    imgPath: "/images/kobovault-mobile.png",
+    alt: "Kobo Vault home screen on a phone",
+    bg: "bg-[#EAF4EF]",
+  },
+];
+
+const ShotCard = ({ shot, cardRef }) => (
+  <div className="project" ref={cardRef}>
+    <div className={`image-wrapper ${shot.bg}`}>
+      <img src={shot.imgPath} alt={shot.alt} loading="lazy" />
+    </div>
+    <h2>{shot.title}</h2>
+    <p className="text-white-50 text-sm mt-1">{shot.text}</p>
+  </div>
+);
+
 const AppShowcase = () => {
   const sectionRef = useRef(null);
   const featuredRef = useRef(null);
   const fashionLabRef = useRef(null);
+  const koboVaultRef = useRef(null);
   const cardRefs = useRef([]);
 
   useGSAP(() => {
@@ -72,7 +100,7 @@ const AppShowcase = () => {
       { opacity: 1, duration: 1.5 }
     );
 
-    const cards = [featuredRef.current, fashionLabRef.current, ...cardRefs.current];
+    const cards = [featuredRef.current, fashionLabRef.current, koboVaultRef.current, ...cardRefs.current];
 
     cards.forEach((card, index) => {
       gsap.fromTo(
@@ -177,6 +205,56 @@ const AppShowcase = () => {
                 key={project.title}
                 project={project}
                 cardRef={(el) => (cardRefs.current[i + 2] = el)}
+              />
+            ))}
+          </div>
+        </div>
+        <div className="showcaselayout mt-20">
+          <div ref={koboVaultRef} className="first-project-wrapper">
+            <div className="image-wrapper">
+              <img
+                src="/images/kobovault.png"
+                alt="Kobo Vault home with balance, recent activity and crypto holdings"
+                loading="lazy"
+              />
+            </div>
+            <div className="text-content">
+              <h2>Kobo Vault: Naira Account &amp; Crypto Wallet</h2>
+              <p className="text-white-50 md:text-xl">
+                A naira bank account and crypto wallet on a real double-entry
+                ledger: PIN-approved transfers, Paystack card top-ups, KYC tiers
+                with daily limits, and crypto at a price locked for 30 seconds.
+                Load tests race 20 transfers at once against a ₦10k balance and
+                exactly 10 go through. Built with Django, DRF, PostgreSQL, React
+                and TypeScript, tested with k6 and OWASP ZAP in CI.
+              </p>
+              <div className="flex flex-wrap gap-3 mt-4">
+                <a
+                  href="https://kobo-vault-app.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-block px-6 py-2 bg-blue-500 text-white rounded-md hover:bg-blue-600 transition-colors"
+                >
+                  Live demo
+                </a>
+                <a
+                  href="https://github.com/emmy1472/kobo-vault"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-block px-6 py-2 border border-white/30 text-white rounded-md hover:border-white/60 transition-colors"
+                >
+                  Source code
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div className="project-list-wrapper overflow-hidden">
+            {koboVaultShots.map((shot, i) => (
+              <ShotCard
+                key={shot.title}
+                shot={shot}
+                cardRef={(el) => (cardRefs.current[i + 4] = el)}
               />
             ))}
           </div>
